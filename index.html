@@ -17,20 +17,18 @@
       --forest-soft: #eaf4e7;
       --forest-border: #b7d3b0;
 
-      /* Distinct Highlight Color for TOGGLE / CHOICE TO MAKE Cards */
-      --choice-bg: linear-gradient(145deg, #fffbeb 0%, #fef3c7 100%);
-      --choice-border: #d97706;
-      --choice-badge-bg: #b45309;
+      /* Distinct Highlight Color for TOGGLE / CHOICE TO MAKE Cards + Bright Red Tag */
+      --choice-bg: linear-gradient(145deg, #fffbeb 0%, #fef08a 100%);
+      --choice-border: #dc2626;
+      --choice-badge-bg: #dc2626;
       --choice-badge-text: #ffffff;
-      --choice-num-bg: #d97706;
+      --choice-num-bg: #dc2626;
     }
 
     * { box-sizing: border-box; }
     html, body {
       margin: 0;
       padding: 0;
-      height: 100vh;
-      overflow: hidden;
       background: var(--canvas);
       color: var(--ink);
       font-family: "Geist", "Segoe UI Variable", -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
@@ -38,51 +36,49 @@
     }
 
     .page-wrap {
-      max-width: 1180px;
-      width: 96vw;
-      height: 100vh;
+      max-width: 1220px;
+      width: 97vw;
       margin: 0 auto;
-      padding: 6px 0 8px;
+      padding: 8px 0 10px;
       display: flex;
       flex-direction: column;
-      gap: 6px;
+      gap: 8px;
     }
 
-    /* Compact 15-Inch Laptop Top Header Banner */
+    /* Compact 15-Inch Laptop Top Header Banner (Hugs Content — Zero Dead Space) */
     .hero-banner {
       background: linear-gradient(125deg, #183816 0%, #274f24 60%, #1f421c 100%);
       color: #fff;
       border-radius: 11px;
-      padding: 7px 14px;
+      padding: 9px 15px;
       box-shadow: 0 4px 14px rgba(24, 56, 22, 0.15);
       border: 1px solid rgba(255, 255, 255, 0.14);
-      flex-shrink: 0;
     }
 
     .hero-copy-grid {
       display: grid;
-      grid-template-columns: 2.25fr 1fr;
-      gap: 11px;
+      grid-template-columns: 2.3fr 1fr;
+      gap: 12px;
       align-items: center;
     }
     .hero-left {
       display: flex;
       flex-direction: column;
-      gap: 2px;
+      gap: 3px;
     }
     .brand-kicker {
       display: inline-flex;
       align-items: center;
       gap: 6px;
-      font-size: 10.5px;
+      font-size: 11px;
       font-weight: 800;
       text-transform: uppercase;
       letter-spacing: 0.05em;
       color: #fde68a;
     }
     .brand-dot {
-      width: 16px;
-      height: 16px;
+      width: 17px;
+      height: 17px;
       border-radius: 4px;
       background: rgba(253, 230, 138, 0.18);
       border: 1px solid rgba(253, 230, 138, 0.45);
@@ -90,13 +86,13 @@
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      font-size: 10px;
+      font-size: 10.5px;
       font-weight: 900;
     }
     .hero-speech {
       margin: 0;
-      font-size: clamp(11.3px, 1.28vh, 13.2px);
-      line-height: 1.32;
+      font-size: 13.4px;
+      line-height: 1.36;
       color: #f7f9f6;
       font-weight: 500;
     }
@@ -108,7 +104,7 @@
     .hero-right {
       display: flex;
       flex-direction: column;
-      gap: 4px;
+      gap: 5px;
     }
     .pillars-pair {
       display: grid;
@@ -118,22 +114,22 @@
     .pillar-chip {
       background: rgba(255, 255, 255, 0.11);
       border: 1px solid rgba(255, 255, 255, 0.22);
-      border-radius: 7px;
-      padding: 4px 8px;
+      border-radius: 8px;
+      padding: 5px 9px;
       display: flex;
       flex-direction: column;
       gap: 1px;
     }
     .pillar-chip-label {
-      font-size: 10px;
+      font-size: 10.5px;
       font-weight: 900;
       letter-spacing: 0.04em;
       text-transform: uppercase;
       color: #fde68a;
     }
     .pillar-chip-desc {
-      font-size: clamp(10.8px, 1.18vh, 12.2px);
-      line-height: 1.22;
+      font-size: 12.2px;
+      line-height: 1.25;
       color: #ffffff;
       font-weight: 600;
     }
@@ -142,47 +138,51 @@
       align-items: center;
       justify-content: center;
       gap: 5px;
-      background: #fef3c7;
-      color: #92400e;
-      border: 1px solid #f59e0b;
-      padding: 2px 8px;
+      background: #dc2626;
+      color: #ffffff;
+      border: 1.5px solid #fca5a5;
+      padding: 3px 10px;
       border-radius: 999px;
-      font-size: 10px;
+      font-size: 10.5px;
       font-weight: 900;
-      letter-spacing: 0.03em;
+      letter-spacing: 0.04em;
       text-transform: uppercase;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.22);
     }
 
-    /* 9-Box 15-Inch Laptop Infographic Grid */
+    /* Proportional 24-Column Bento Grid — Every Box Hugs Its Exact Word Count (Zero Dead Space) */
     .infographic-grid {
-      flex: 1;
-      min-height: 0;
       display: grid;
-      grid-template-columns: 0.92fr 1.34fr 0.94fr;
-      grid-template-rows: 1.32fr 1.02fr 0.82fr;
-      gap: 6px;
+      grid-template-columns: repeat(24, minmax(0, 1fr));
+      gap: 8px;
+      align-items: stretch;
     }
+
+    .span-15 { grid-column: span 15; }
+    .span-9  { grid-column: span 9; }
+    .span-8  { grid-column: span 8; }
+    .span-7  { grid-column: span 7; }
+    .span-5  { grid-column: span 5; }
+    .span-4  { grid-column: span 4; }
 
     .info-card {
       background: var(--card-bg);
       border: 1.5px solid var(--card-border);
-      border-top: 3.5px solid var(--forest);
+      border-top: 4px solid var(--forest);
       border-radius: 10px;
-      padding: 7px 11px 8px;
-      box-shadow: 0 2px 6px rgba(23, 23, 22, 0.04);
+      padding: 9px 12px 10px;
+      box-shadow: 0 2px 7px rgba(23, 23, 22, 0.05);
       display: flex;
       flex-direction: column;
-      gap: 4px;
-      min-height: 0;
-      overflow: hidden;
+      gap: 5px;
     }
 
-    /* Special Highlighted Cards: TOGGLE / CHOICE TO MAKE */
+    /* Amber Cards With Bright Red Accent & Bright Red TOGGLE / CHOICE TO MAKE Badge */
     .info-card.choice-card {
       background: var(--choice-bg);
       border: 2px solid var(--choice-border);
-      border-top: 4.5px solid var(--choice-badge-bg);
-      box-shadow: 0 3px 10px rgba(217, 119, 6, 0.13);
+      border-top: 5px solid var(--choice-border);
+      box-shadow: 0 4px 14px rgba(220, 38, 38, 0.16);
     }
 
     .card-top {
@@ -191,7 +191,6 @@
       justify-content: space-between;
       gap: 6px;
       flex-wrap: wrap;
-      flex-shrink: 0;
     }
     .card-title-row {
       display: flex;
@@ -200,12 +199,12 @@
       min-width: 0;
     }
     .num-badge {
-      width: 20px;
-      height: 20px;
-      border-radius: 5px;
+      width: 22px;
+      height: 22px;
+      border-radius: 6px;
       background: var(--forest);
       color: #fff;
-      font-size: 11.5px;
+      font-size: 12px;
       font-weight: 900;
       display: inline-flex;
       align-items: center;
@@ -218,53 +217,53 @@
     }
 
     .card-icon {
-      width: 15px;
-      height: 15px;
+      width: 16px;
+      height: 16px;
       color: var(--forest);
       flex-shrink: 0;
     }
     .info-card.choice-card .card-icon {
-      color: #b45309;
+      color: #dc2626;
     }
 
     .card-title {
       margin: 0;
-      font-size: clamp(12.5px, 1.42vh, 14.5px);
+      font-size: 14.8px;
       font-weight: 800;
       color: var(--ink);
-      line-height: 1.18;
+      line-height: 1.2;
     }
 
     .choice-tag {
       display: inline-flex;
       align-items: center;
-      gap: 3px;
+      gap: 4px;
       background: var(--choice-badge-bg);
       color: var(--choice-badge-text);
-      padding: 2px 7px;
+      padding: 3px 9px;
       border-radius: 999px;
-      font-size: 9.5px;
+      font-size: 10.5px;
       font-weight: 900;
-      letter-spacing: 0.025em;
+      letter-spacing: 0.03em;
       text-transform: uppercase;
       white-space: nowrap;
       flex-shrink: 0;
+      box-shadow: 0 2px 6px rgba(220, 38, 38, 0.35);
     }
 
     .card-body {
       margin: 0;
-      font-size: clamp(11.2px, 1.26vh, 13.3px);
-      line-height: 1.31;
-      color: #262522;
+      font-size: 13.5px;
+      line-height: 1.37;
+      color: #201f1d;
     }
 
-    @media (max-width: 760px), (max-height: 430px) {
-      html, body { height: auto; overflow: auto; }
-      .page-wrap { height: auto; padding: 10px 0 18px; }
+    @media (max-width: 900px) {
       .hero-copy-grid { grid-template-columns: 1fr; }
-      .infographic-grid { grid-template-columns: 1fr 1fr; grid-template-rows: auto; }
+      .infographic-grid { grid-template-columns: 1fr 1fr; }
+      .span-15, .span-9, .span-8, .span-7, .span-5, .span-4 { grid-column: span 1; }
     }
-    @media (max-width: 560px) {
+    @media (max-width: 580px) {
       .pillars-pair { grid-template-columns: 1fr; }
       .infographic-grid { grid-template-columns: 1fr; }
     }
@@ -296,15 +295,15 @@
               <span class="pillar-chip-desc">Site visitors becoming customers</span>
             </div>
           </div>
-          <div class="legend-pill">⇄ Amber Boxes = Toggle / Choice to Make</div>
+          <div class="legend-pill">⇄ Bright Red Tag = Toggle / Choice to Make</div>
         </div>
       </div>
     </header>
 
-    <!-- 9 INFOGRAPHIC BOXES -->
+    <!-- 9 PROPORTIONAL INFOGRAPHIC BOXES (ZERO DEAD SPACE) -->
     <section class="infographic-grid">
-      <!-- Box 1 -->
-      <article class="info-card">
+      <!-- Row 1: Box 1 (9 cols) + Box 2 (15 cols) -->
+      <article class="info-card span-9">
         <div class="card-top">
           <div class="card-title-row">
             <span class="num-badge">1</span>
@@ -318,7 +317,7 @@
       </article>
 
       <!-- Box 2 (TOGGLE / CHOICE TO MAKE) -->
-      <article class="info-card choice-card">
+      <article class="info-card choice-card span-15">
         <div class="card-top">
           <div class="card-title-row">
             <span class="num-badge">2</span>
@@ -332,8 +331,8 @@
         </p>
       </article>
 
-      <!-- Box 3 (TOGGLE / CHOICE TO MAKE) -->
-      <article class="info-card choice-card">
+      <!-- Row 2: Box 3 (9 cols) + Box 4 (8 cols) + Box 5 (7 cols) -->
+      <article class="info-card choice-card span-9">
         <div class="card-top">
           <div class="card-title-row">
             <span class="num-badge">3</span>
@@ -347,8 +346,7 @@
         </p>
       </article>
 
-      <!-- Box 4 -->
-      <article class="info-card">
+      <article class="info-card span-8">
         <div class="card-top">
           <div class="card-title-row">
             <span class="num-badge">4</span>
@@ -361,8 +359,7 @@
         </p>
       </article>
 
-      <!-- Box 5 -->
-      <article class="info-card">
+      <article class="info-card span-7">
         <div class="card-top">
           <div class="card-title-row">
             <span class="num-badge">5</span>
@@ -375,8 +372,8 @@
         </p>
       </article>
 
-      <!-- Box 6 (TOGGLE / CHOICE TO MAKE) -->
-      <article class="info-card choice-card">
+      <!-- Row 3: Box 6 (8 cols) + Box 7 (5 cols) + Box 8 (7 cols) + Box 9 (4 cols) -->
+      <article class="info-card choice-card span-8">
         <div class="card-top">
           <div class="card-title-row">
             <span class="num-badge">6</span>
@@ -390,8 +387,7 @@
         </p>
       </article>
 
-      <!-- Box 7 -->
-      <article class="info-card">
+      <article class="info-card span-5">
         <div class="card-top">
           <div class="card-title-row">
             <span class="num-badge">7</span>
@@ -404,8 +400,7 @@
         </p>
       </article>
 
-      <!-- Box 8 -->
-      <article class="info-card">
+      <article class="info-card span-7">
         <div class="card-top">
           <div class="card-title-row">
             <span class="num-badge">8</span>
@@ -418,8 +413,7 @@
         </p>
       </article>
 
-      <!-- Box 9 -->
-      <article class="info-card">
+      <article class="info-card span-4">
         <div class="card-top">
           <div class="card-title-row">
             <span class="num-badge">9</span>
