@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>ConvertsBetter · Call #2 SEO &amp; Conversion Drivers Infographic</title>
+  <style>
+    :root {
+      --canvas: #f2efe8;
+      --card-bg: #ffffff;
+      --card-border: #d7d2c6;
+      --ink: #171716;
+      --muted: #4b473f;
+      --forest-deep: #1b3d19;
+      --forest: #2f5a2b;
+      --forest-soft: #eaf4e7;
+      --forest-border: #b7d3b0;
+
+      /* Distinct Highlight Color for TOGGLE / CHOICE TO MAKE Cards */
+      --choice-bg: linear-gradient(145deg, #fffbeb 0%, #fef3c7 100%);
+      --choice-border: #d97706;
+      --choice-badge-bg: #b45309;
+      --choice-badge-text: #ffffff;
+      --choice-num-bg: #d97706;
+    }
+
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--canvas);
+      color: var(--ink);
+      font-family: "Geist", "Segoe UI Variable", -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .page-wrap {
+      max-width: 1440px;
+      width: 96vw;
+      margin: 0 auto;
+      padding: 16px 0 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    /* Top Infographic Header Banner */
+    .hero-banner {
+      background: linear-gradient(125deg, #183816 0%, #274f24 60%, #1f421c 100%);
+      color: #fff;
+      border-radius: 18px;
+      padding: 20px 26px;
+      box-shadow: 0 10px 28px rgba(24, 56, 22, 0.18);
+      border: 1.5px solid rgba(255, 255, 255, 0.12);
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .hero-top-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .brand-kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      font-size: 13.5px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #fde68a;
+    }
+    .brand-dot {
+      width: 24px;
+      height: 24px;
+      border-radius: 6px;
+      background: rgba(253, 230, 138, 0.18);
+      border: 1px solid rgba(253, 230, 138, 0.45);
+      color: #fde68a;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 14px;
+      font-weight: 900;
+    }
+    .legend-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      background: #fef3c7;
+      color: #92400e;
+      border: 1.5px solid #f59e0b;
+      padding: 5px 13px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      font-weight: 900;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    .hero-copy-grid {
+      display: grid;
+      grid-template-columns: 1.65fr 1fr;
+      gap: 18px;
+      align-items: center;
+    }
+    .hero-speech {
+      margin: 0;
+      font-size: 16.5px;
+      line-height: 1.52;
+      color: #f7f9f6;
+      font-weight: 500;
+    }
+    .hero-speech strong {
+      color: #fef08a;
+      font-weight: 800;
+    }
+
+    .pillars-pair {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+    .pillar-chip {
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      border-radius: 12px;
+      padding: 12px 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .pillar-chip-label {
+      font-size: 13px;
+      font-weight: 900;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: #fde68a;
+    }
+    .pillar-chip-desc {
+      font-size: 14.5px;
+      line-height: 1.38;
+      color: #ffffff;
+      font-weight: 600;
+    }
+
+    /* 9-Box Infographic Grid */
+    .infographic-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.15fr 1fr;
+      gap: 14px;
+      align-items: stretch;
+    }
+
+    .info-card {
+      background: var(--card-bg);
+      border: 1.5px solid var(--card-border);
+      border-top: 5px solid var(--forest);
+      border-radius: 15px;
+      padding: 16px 18px 18px;
+      box-shadow: 0 4px 14px rgba(23, 23, 22, 0.05);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      position: relative;
+    }
+
+    /* Special Highlighted Cards: TOGGLE / CHOICE TO MAKE */
+    .info-card.choice-card {
+      background: var(--choice-bg);
+      border: 2px solid var(--choice-border);
+      border-top: 6px solid var(--choice-badge-bg);
+      box-shadow: 0 8px 22px rgba(217, 119, 6, 0.16);
+    }
+
+    .card-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .card-title-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+    }
+    .num-badge {
+      width: 30px;
+      height: 30px;
+      border-radius: 8px;
+      background: var(--forest);
+      color: #fff;
+      font-size: 14.5px;
+      font-weight: 900;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .info-card.choice-card .num-badge {
+      background: var(--choice-num-bg);
+      color: #fff;
+    }
+
+    .card-icon {
+      width: 22px;
+      height: 22px;
+      color: var(--forest);
+      flex-shrink: 0;
+    }
+    .info-card.choice-card .card-icon {
+      color: #b45309;
+    }
+
+    .card-title {
+      margin: 0;
+      font-size: 17.5px;
+      font-weight: 800;
+      color: var(--ink);
+      line-height: 1.25;
+    }
+
+    .choice-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      background: var(--choice-badge-bg);
+      color: var(--choice-badge-text);
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 11.5px;
+      font-weight: 900;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      white-space: nowrap;
+      box-shadow: 0 2px 6px rgba(180, 83, 9, 0.25);
+    }
+
+    .card-body {
+      margin: 0;
+      font-size: 15.5px;
+      line-height: 1.5;
+      color: #262522;
+    }
+
+    @media (max-width: 1080px) {
+      .hero-copy-grid { grid-template-columns: 1fr; }
+      .infographic-grid { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 700px) {
+      .pillars-pair { grid-template-columns: 1fr; }
+      .infographic-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page-wrap">
+    <!-- HEADER -->
+    <header class="hero-banner">
+      <div class="hero-top-row">
+        <div class="brand-kicker">
+          <span class="brand-dot">↗</span>
+          <span>ConvertsBetter · Call #2 Website Presentation Aide-Memoire</span>
+        </div>
+        <div class="legend-pill">⇄ Amber Boxes = Toggle / Choice to Make</div>
+      </div>
+
+      <div class="hero-copy-grid">
+        <p class="hero-speech">
+          “We’re going to talk about your new site and I am going to explain just some of the <strong>SEO</strong> and <strong>Conversion</strong> drivers built into this site so you have an understanding of why the leads will come. I can’t go into everything as it would be a 4 hour call. But we’ll talk about the main things. I like to draw a difference between <strong>SEO</strong> and <strong>Conversion</strong>. <strong>SEO</strong> is about making Google see your website. <strong>Conversion</strong> is about site visitors becoming customers. We do both. A lot of it is very subtle and very powerful.”
+        </p>
+
+        <div class="pillars-pair">
+          <div class="pillar-chip">
+            <span class="pillar-chip-label">1 · SEO</span>
+            <span class="pillar-chip-desc">Making Google see your website</span>
+          </div>
+          <div class="pillar-chip">
+            <span class="pillar-chip-label">2 · Conversion</span>
+            <span class="pillar-chip-desc">Site visitors becoming customers</span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- 9 INFOGRAPHIC BOXES -->
+    <section class="infographic-grid">
+      <!-- Box 1 -->
+      <article class="info-card">
+        <div class="card-top">
+          <div class="card-title-row">
+            <span class="num-badge">1</span>
+            <svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg>
+            <h2 class="card-title">Things You Won’t See</h2>
+          </div>
+        </div>
+        <p class="card-body">
+          In the background over the first few weeks and months we write and drip feed articles, not for human consumption, but for Google to see an ongoing active commercial participant. We do that for you in the background.
+        </p>
+      </article>
+
+      <!-- Box 2 (TOGGLE / CHOICE TO MAKE) -->
+      <article class="info-card choice-card">
+        <div class="card-top">
+          <div class="card-title-row">
+            <span class="num-badge">2</span>
+            <svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/><path d="M15 13h3M15 17h3M6 14h6"/></svg>
+            <h2 class="card-title">The Hero Header / Above the Fold</h2>
+          </div>
+          <span class="choice-tag">⇄ Toggle / Choice to Make</span>
+        </div>
+        <p class="card-body">
+          This is a major driver of SEO and Conversion. Most small business sites waste their top headline on vague slogans like ‘Quality You Can Trust.’ Naming the exact service and city right away tells buyers, Google Maps, and ChatGPT what this company actually sells. Long 10-question forms kill leads on mobile phones. Keeping it to three quick fields gets far more people to reach out, and the unchecked text-message box is required by US phone carriers before a business is allowed to text leads.
+        </p>
+      </article>
+
+      <!-- Box 3 (TOGGLE / CHOICE TO MAKE) -->
+      <article class="info-card choice-card">
+        <div class="card-top">
+          <div class="card-title-row">
+            <span class="num-badge">3</span>
+            <svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="8" height="7" rx="1.5"/><rect x="13" y="4" width="8" height="7" rx="1.5"/><rect x="3" y="13" width="8" height="7" rx="1.5"/><rect x="13" y="13" width="8" height="7" rx="1.5"/></svg>
+            <h2 class="card-title">Services and Pricing</h2>
+          </div>
+          <span class="choice-tag">⇄ Toggle / Choice to Make</span>
+        </div>
+        <p class="card-body">
+          Google Maps ranks businesses higher when the service headings on their website match the exact categories chosen on their Google Business Profile. Every card also clicks into its own full page so each service can rank on its own.
+        </p>
+      </article>
+
+      <!-- Box 4 -->
+      <article class="info-card">
+        <div class="card-top">
+          <div class="card-title-row">
+            <span class="num-badge">4</span>
+            <svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+            <h2 class="card-title">What to Expect</h2>
+          </div>
+        </div>
+        <p class="card-body">
+          People hesitate to call mechanics, doctors, or contractors when they do not know what happens next. Explaining the visit in three simple steps removes that fear and gets more calls.
+        </p>
+      </article>
+
+      <!-- Box 5 -->
+      <article class="info-card">
+        <div class="card-top">
+          <div class="card-title-row">
+            <span class="num-badge">5</span>
+            <svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+            <h2 class="card-title">Meet / Owner – Local Promise</h2>
+          </div>
+        </div>
+        <p class="card-body">
+          Right before someone decides whether to call, seeing a concrete promise (like written approval before any repair starts) pushes hesitant buyers over the line.
+        </p>
+      </article>
+
+      <!-- Box 6 (TOGGLE / CHOICE TO MAKE) -->
+      <article class="info-card choice-card">
+        <div class="card-top">
+          <div class="card-title-row">
+            <span class="num-badge">6</span>
+            <svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <h2 class="card-title">Google Reviews</h2>
+          </div>
+          <span class="choice-tag">⇄ Toggle / Choice to Make</span>
+        </div>
+        <p class="card-body">
+          Most agency websites paste fake-looking quotes like ‘Great job! - Sarah M.’ with no proof. Every review ONYX puts on a page links straight to the real review on Google Maps so buyers and search engines can verify it.
+        </p>
+      </article>
+
+      <!-- Box 7 -->
+      <article class="info-card">
+        <div class="card-top">
+          <div class="card-title-row">
+            <span class="num-badge">7</span>
+            <svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+            <h2 class="card-title">FAQs</h2>
+          </div>
+        </div>
+        <p class="card-body">
+          ChatGPT and Google’s AI answer box love pulling short question-and-answer blocks straight onto the top of search results.
+        </p>
+      </article>
+
+      <!-- Box 8 -->
+      <article class="info-card">
+        <div class="card-top">
+          <div class="card-title-row">
+            <span class="num-badge">8</span>
+            <svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            <h2 class="card-title">Operating Hours</h2>
+          </div>
+        </div>
+        <p class="card-body">
+          Google cross-checks a website’s street address and 7-day hours against its Google Maps profile. Matching them 1-for-1 in a clean table strengthens Google Maps rankings.
+        </p>
+      </article>
+
+      <!-- Box 9 -->
+      <article class="info-card">
+        <div class="card-top">
+          <div class="card-title-row">
+            <span class="num-badge">9</span>
+            <svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <h2 class="card-title">Call to Action</h2>
+          </div>
+        </div>
+        <p class="card-body">
+          Standard conversion technique. We all know what a call to action is.
+        </p>
+      </article>
+    </section>
+  </main>
+</body>
+</html>
