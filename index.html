@@ -45,109 +45,26 @@
       gap: 8px;
     }
 
-    /* Compact 15-Inch Laptop Top Header Banner (Hugs Content — Zero Dead Space) */
+    /* Compact 15-Inch Laptop Top Header Banner (Strictly Jimmy's Header Text — Zero Duplication) */
     .hero-banner {
       background: linear-gradient(125deg, #183816 0%, #274f24 60%, #1f421c 100%);
       color: #fff;
       border-radius: 11px;
-      padding: 9px 15px;
+      padding: 11px 18px;
       box-shadow: 0 4px 14px rgba(24, 56, 22, 0.15);
       border: 1px solid rgba(255, 255, 255, 0.14);
     }
 
-    .hero-copy-grid {
-      display: grid;
-      grid-template-columns: 2.3fr 1fr;
-      gap: 12px;
-      align-items: center;
-    }
-    .hero-left {
-      display: flex;
-      flex-direction: column;
-      gap: 3px;
-    }
-    .brand-kicker {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      font-size: 11px;
-      font-weight: 800;
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-      color: #fde68a;
-    }
-    .brand-dot {
-      width: 17px;
-      height: 17px;
-      border-radius: 4px;
-      background: rgba(253, 230, 138, 0.18);
-      border: 1px solid rgba(253, 230, 138, 0.45);
-      color: #fde68a;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 10.5px;
-      font-weight: 900;
-    }
     .hero-speech {
       margin: 0;
-      font-size: 13.4px;
-      line-height: 1.36;
+      font-size: 14px;
+      line-height: 1.42;
       color: #f7f9f6;
       font-weight: 500;
     }
     .hero-speech strong {
       color: #fef08a;
       font-weight: 800;
-    }
-
-    .hero-right {
-      display: flex;
-      flex-direction: column;
-      gap: 5px;
-    }
-    .pillars-pair {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 6px;
-    }
-    .pillar-chip {
-      background: rgba(255, 255, 255, 0.11);
-      border: 1px solid rgba(255, 255, 255, 0.22);
-      border-radius: 8px;
-      padding: 5px 9px;
-      display: flex;
-      flex-direction: column;
-      gap: 1px;
-    }
-    .pillar-chip-label {
-      font-size: 10.5px;
-      font-weight: 900;
-      letter-spacing: 0.04em;
-      text-transform: uppercase;
-      color: #fde68a;
-    }
-    .pillar-chip-desc {
-      font-size: 12.2px;
-      line-height: 1.25;
-      color: #ffffff;
-      font-weight: 600;
-    }
-    .legend-pill {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 5px;
-      background: #dc2626;
-      color: #ffffff;
-      border: 1.5px solid #fca5a5;
-      padding: 3px 10px;
-      border-radius: 999px;
-      font-size: 10.5px;
-      font-weight: 900;
-      letter-spacing: 0.04em;
-      text-transform: uppercase;
-      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.22);
     }
 
     /* Proportional 24-Column Bento Grid — Every Box Hugs Its Exact Word Count (Zero Dead Space) */
@@ -259,12 +176,10 @@
     }
 
     @media (max-width: 900px) {
-      .hero-copy-grid { grid-template-columns: 1fr; }
       .infographic-grid { grid-template-columns: 1fr 1fr; }
       .span-15, .span-9, .span-8, .span-7, .span-5, .span-4 { grid-column: span 1; }
     }
     @media (max-width: 580px) {
-      .pillars-pair { grid-template-columns: 1fr; }
       .infographic-grid { grid-template-columns: 1fr; }
     }
   </style>
@@ -273,31 +188,9 @@
   <main class="page-wrap">
     <!-- HEADER -->
     <header class="hero-banner">
-      <div class="hero-copy-grid">
-        <div class="hero-left">
-          <div class="brand-kicker">
-            <span class="brand-dot">↗</span>
-            <span>ConvertsBetter · Call #2 Website Presentation Aide-Memoire</span>
-          </div>
-          <p class="hero-speech">
-            “We’re going to talk about your new site and I am going to explain just some of the <strong>SEO</strong> and <strong>Conversion</strong> drivers built into this site so you have an understanding of why the leads will come. I can’t go into everything as it would be a 4 hour call. But we’ll talk about the main things. I like to draw a difference between <strong>SEO</strong> and <strong>Conversion</strong>. <strong>SEO</strong> is about making Google see your website. <strong>Conversion</strong> is about site visitors becoming customers. We do both. A lot of it is very subtle and very powerful.”
-          </p>
-        </div>
-
-        <div class="hero-right">
-          <div class="pillars-pair">
-            <div class="pillar-chip">
-              <span class="pillar-chip-label">1 · SEO</span>
-              <span class="pillar-chip-desc">Making Google see your website</span>
-            </div>
-            <div class="pillar-chip">
-              <span class="pillar-chip-label">2 · Conversion</span>
-              <span class="pillar-chip-desc">Site visitors becoming customers</span>
-            </div>
-          </div>
-          <div class="legend-pill">⇄ Bright Red Tag = Toggle / Choice to Make</div>
-        </div>
-      </div>
+      <p class="hero-speech">
+        “We’re going to talk about your new site and I am going to explain just some of the <strong>SEO</strong> and <strong>Conversion</strong> drivers built into this site so you have an understanding of why the leads will come. I can’t go into everything as it would be a 4 hour call. But we’ll talk about the main things. I like to draw a difference between <strong>SEO</strong> and <strong>Conversion</strong>. <strong>SEO</strong> is about making Google see your website. <strong>Conversion</strong> is about site visitors becoming customers. We do both. A lot of it is very subtle and very powerful.”
+      </p>
     </header>
 
     <!-- 9 PROPORTIONAL INFOGRAPHIC BOXES (ZERO DEAD SPACE) -->
