@@ -76,6 +76,8 @@
     }
 
     .span-15 { grid-column: span 15; }
+    .span-14 { grid-column: span 14; }
+    .span-10 { grid-column: span 10; }
     .span-9  { grid-column: span 9; }
     .span-8  { grid-column: span 8; }
     .span-7  { grid-column: span 7; }
@@ -177,7 +179,7 @@
 
     @media (max-width: 900px) {
       .infographic-grid { grid-template-columns: 1fr 1fr; }
-      .span-15, .span-9, .span-8, .span-7, .span-5, .span-4 { grid-column: span 1; }
+      .span-15, .span-14, .span-10, .span-9, .span-8, .span-7, .span-5, .span-4 { grid-column: span 1; }
     }
     @media (max-width: 580px) {
       .infographic-grid { grid-template-columns: 1fr; }
@@ -195,22 +197,22 @@
 
     <!-- 9 PROPORTIONAL INFOGRAPHIC BOXES (ZERO DEAD SPACE) -->
     <section class="infographic-grid">
-      <!-- Row 1: Box 1 (9 cols) + Box 2 (15 cols) -->
-      <article class="info-card span-9">
+      <!-- Row 1: Box 1 (10 cols) + Box 2 (14 cols) -->
+      <article class="info-card span-10">
         <div class="card-top">
           <div class="card-title-row">
             <span class="num-badge">1</span>
             <svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg>
-            <h2 class="card-title">Things You Won’t See</h2>
+            <h2 class="card-title">Things We Do Out of Sight</h2>
           </div>
         </div>
         <p class="card-body">
-          In the background over the first few weeks and months we write and drip feed articles, not for human consumption, but for Google to see an ongoing active commercial participant. We do that for you in the background.
+          In the background over the first few weeks and months we write and drip feed articles, not for human consumption, but for Google to see an ongoing active commercial participant. We do that for you in the background, you won’t see it happening, but this shows Google you are an active participant in the market and it’s a home run for SEO.
         </p>
       </article>
 
       <!-- Box 2 (TOGGLE / CHOICE TO MAKE) -->
-      <article class="info-card choice-card span-15">
+      <article class="info-card choice-card span-14">
         <div class="card-top">
           <div class="card-title-row">
             <span class="num-badge">2</span>
